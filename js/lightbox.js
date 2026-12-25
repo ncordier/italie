@@ -20,6 +20,9 @@
   var img = overlay.querySelector('.lb-img');
   var caption = overlay.querySelector('.lb-caption');
   var counter = overlay.querySelector('.lb-counter');
+  var closeButton = overlay.querySelector('.lb-close');
+  var prevButton = overlay.querySelector('.lb-prev');
+  var nextButton = overlay.querySelector('.lb-next');
 
   var items = triggers.map(function (el) {
     var thumbImg = el.querySelector('img');
@@ -29,6 +32,12 @@
       alt: thumbImg ? thumbImg.alt : ''
     };
   });
+
+  if (items.length < 2) {
+    prevButton.hidden = true;
+    nextButton.hidden = true;
+    counter.hidden = true;
+  }
 
   var current = 0;
   var lastFocus = null;
@@ -46,27 +55,53 @@
     show(i);
     overlay.hidden = false;
     document.body.style.overflow = 'hidden';
-    overlay.querySelector('.lb-close').focus();
+    closeButton.focus();
   }
 
   function close() {
     overlay.hidden = true;
-    img.src = '';
+    img.removeAttribute('src');
     document.body.style.overflow = '';
     if (lastFocus) lastFocus.focus();
+  }
+
+  function trapFocus(e) {
+    var focusable = Array.prototype.slice.call(
+      overlay.querySelectorAll('button:not([hidden])')
+    );
+    if (!focusable.length) return;
+    var first = focusable[0];
+    var last = focusable[focusable.length - 1];
+    var activeIndex = focusable.indexOf(document.activeElement);
+    if (activeIndex === -1) {
+      e.preventDefault();
+      (e.shiftKey ? last : first).focus();
+    } else if (e.shiftKey && activeIndex === 0) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && activeIndex === focusable.length - 1) {
+      e.preventDefault();
+      first.focus();
+    }
   }
 
   triggers.forEach(function (el, i) {
     el.addEventListener('click', function () { open(i); });
   });
-  overlay.querySelector('.lb-close').addEventListener('click', close);
-  overlay.querySelector('.lb-prev').addEventListener('click', function () { show(current - 1); });
-  overlay.querySelector('.lb-next').addEventListener('click', function () { show(current + 1); });
+  closeButton.addEventListener('click', close);
+  prevButton.addEventListener('click', function () { show(current - 1); });
+  nextButton.addEventListener('click', function () { show(current + 1); });
   overlay.addEventListener('click', function (e) { if (e.target === overlay) close(); });
   document.addEventListener('keydown', function (e) {
     if (overlay.hidden) return;
-    if (e.key === 'Escape') close();
-    else if (e.key === 'ArrowLeft') show(current - 1);
-    else if (e.key === 'ArrowRight') show(current + 1);
+    if (e.key === 'Escape') {
+      close();
+    } else if (e.key === 'Tab') {
+      trapFocus(e);
+    } else if (items.length > 1 && e.key === 'ArrowLeft') {
+      show(current - 1);
+    } else if (items.length > 1 && e.key === 'ArrowRight') {
+      show(current + 1);
+    }
   });
 })();

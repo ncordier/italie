@@ -16,7 +16,7 @@ italie/
 ├── js/lightbox.js      # Dependency-free lightbox (click a photo; Esc/arrows to navigate)
 ├── images/             # Thumbnails (images/N.jpg)
 ├── big/                # Full-size photos (big/N.jpg)
-└── archive/            # Original 2003 HTML 4.01 site, preserved as published
+└── archive/            # 2003 HTML 4.01 site, with tracking disabled
 ```
 
 Each destination page shows its photos with their original French captions in a
@@ -37,12 +37,11 @@ dependencies).
 
 ## The 2003 original
 
-The untouched original site (HTML 4.01, table layout, iso-8859-1) lives in
-`archive/`. Every page of the new site links to it via the "Site original de
-2003" badge. Internal asset paths in the archive were adjusted (`../images/`,
-`../big/`) so it still renders from its new location; its external links
-(link-exchange banner, old email, analytics tracker) are intentionally left
-as they were.
+The original site (HTML 4.01, table layout, iso-8859-1) lives in `archive/`.
+Every page of the new site links to it via the "Site original de 2003" badge.
+Internal asset paths in the archive were adjusted (`../images/`, `../big/`) so
+it still renders from its new location. The legacy analytics tracker and old
+email address have been removed from the published archive.
 
 ## Credits
 

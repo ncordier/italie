@@ -3,7 +3,7 @@
   --ink: #1c1c1c;
   --red: #d62828;
   --card-bg: #fff8e1;
-  --link: #0b4fdd;
+  --link: #123f9e;
   --shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
 }
 
@@ -205,11 +205,11 @@ a:hover { text-decoration-thickness: 2px; }
   display: flex;
   flex-direction: column;
   justify-content: center;
-  background: linear-gradient(135deg, #d62828, #ff7b00);
+  background: linear-gradient(135deg, #b71c1c, #d62828);
 }
 
 .card-no-photo .card-title { color: #fff; padding-bottom: 0.2rem; }
-.card-no-photo .card-sub { color: rgba(255, 255, 255, 0.9); }
+.card-no-photo .card-sub { color: #fff; }
 
 .story-link { text-align: center; margin-top: 2rem; }
 
