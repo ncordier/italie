@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Aller au contenu</a>
 <header class="site-header">
 <p class="archive-badge">Site original de 2003, remasterisé — <a href="archive/index.htm">voir la version d'époque</a></p>
 <h1><a href="index.html">Mes premières vacances en Italie</a></h1>
@@ -22,7 +23,7 @@
 <li><a href="cinque-terre.html">Cinque Terre</a></li>
 <li><a href="florence.html">Florence</a></li>
 <li><a href="pise.html">Pise</a></li>
-<li><a href="lucques.html" class="active">Lucques</a></li>
+<li><a href="lucques.html" class="active" aria-current="page">Lucques</a></li>
 <li><a href="rome.html">Rome</a></li>
 <li><a href="vatican.html">Vatican</a></li>
 <li><a href="pompei.html">Pompéi</a></li>
@@ -35,13 +36,13 @@
 <li><a href="recit.html">Le récit du séjour</a></li>
 </ul>
 </nav>
-<main class="content">
+<main class="content" id="main-content" tabindex="-1">
 <h2>Lucques</h2>
 <div class="gallery">
 <figure class="gallery-item">
-<button type="button" class="thumb" data-full="big/9.jpg" data-caption="Profitons de la tranquillité des rues de cette ville." aria-label="Agrandir la photo : Profitons de la tranquillité des rues de cette ville.">
+<a class="thumb" href="big/9.jpg" data-lightbox data-srcset="images/9.jpg 400w, big/9.jpg 1024w" data-caption="Profitons de la tranquillité des rues de cette ville." aria-label="Agrandir la photo : Profitons de la tranquillité des rues de cette ville.">
 <img src="images/9.jpg" alt="Profitons de la tranquillité des rues de cette ville." width="400" height="600" loading="lazy" decoding="async">
-</button>
+</a>
 <figcaption>Profitons de la tranquillité des rues de cette ville.</figcaption>
 </figure>
 </div>

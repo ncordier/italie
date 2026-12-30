@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Aller au contenu</a>
 <header class="site-header">
 <p class="archive-badge">Site original de 2003, remasterisé — <a href="archive/index.htm">voir la version d'époque</a></p>
 <h1><a href="index.html">Mes premières vacances en Italie</a></h1>
@@ -26,7 +27,7 @@
 <li><a href="rome.html">Rome</a></li>
 <li><a href="vatican.html">Vatican</a></li>
 <li><a href="pompei.html">Pompéi</a></li>
-<li><a href="capri.html" class="active">Capri</a></li>
+<li><a href="capri.html" class="active" aria-current="page">Capri</a></li>
 <li><a href="sorrente.html">Sorrente</a></li>
 <li><a href="vesuve.html">Vésuve</a></li>
 <li><a href="assise.html">Assise</a></li>
@@ -35,25 +36,25 @@
 <li><a href="recit.html">Le récit du séjour</a></li>
 </ul>
 </nav>
-<main class="content">
+<main class="content" id="main-content" tabindex="-1">
 <h2>Capri</h2>
 <div class="gallery">
 <figure class="gallery-item">
-<button type="button" class="thumb" data-full="big/18.jpg" data-caption="Capri, c&#x27;est pas fini !" aria-label="Agrandir la photo : Capri, c&#x27;est pas fini !">
+<a class="thumb" href="big/18.jpg" data-lightbox data-srcset="images/18.jpg 600w, big/18.jpg 1536w" data-caption="Capri, c&#x27;est pas fini !" aria-label="Agrandir la photo : Capri, c&#x27;est pas fini !">
 <img src="images/18.jpg" alt="Capri, c&#x27;est pas fini !" width="600" height="400" loading="lazy" decoding="async">
-</button>
+</a>
 <figcaption>Capri, c&#x27;est pas fini !</figcaption>
 </figure>
 <figure class="gallery-item">
-<button type="button" class="thumb" data-full="big/19.jpg" data-caption="Et l&#x27;eau était vraiment très bonne !" aria-label="Agrandir la photo : Et l&#x27;eau était vraiment très bonne !">
+<a class="thumb" href="big/19.jpg" data-lightbox data-srcset="images/19.jpg 400w, big/19.jpg 1024w" data-caption="Et l&#x27;eau était vraiment très bonne !" aria-label="Agrandir la photo : Et l&#x27;eau était vraiment très bonne !">
 <img src="images/19.jpg" alt="Et l&#x27;eau était vraiment très bonne !" width="400" height="600" loading="lazy" decoding="async">
-</button>
+</a>
 <figcaption>Et l&#x27;eau était vraiment très bonne !</figcaption>
 </figure>
 <figure class="gallery-item">
-<button type="button" class="thumb" data-full="big/20.jpg" data-caption="La végétation, et l&#x27;eau d&#x27;un bleu si profond nous envoûtent." aria-label="Agrandir la photo : La végétation, et l&#x27;eau d&#x27;un bleu si profond nous envoûtent.">
+<a class="thumb" href="big/20.jpg" data-lightbox data-srcset="images/20.jpg 400w, big/20.jpg 1024w" data-caption="La végétation, et l&#x27;eau d&#x27;un bleu si profond nous envoûtent." aria-label="Agrandir la photo : La végétation, et l&#x27;eau d&#x27;un bleu si profond nous envoûtent.">
 <img src="images/20.jpg" alt="La végétation, et l&#x27;eau d&#x27;un bleu si profond nous envoûtent." width="400" height="600" loading="lazy" decoding="async">
-</button>
+</a>
 <figcaption>La végétation, et l&#x27;eau d&#x27;un bleu si profond nous envoûtent.</figcaption>
 </figure>
 </div>
