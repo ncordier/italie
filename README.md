@@ -13,15 +13,22 @@ italie/
 ├── <destination>.html  # 13 destination pages (cinque-terre, florence, … verone)
 ├── recit.html          # Day-by-day diary of the trip (emploi du temps)
 ├── css/style.css       # Stylesheet (responsive, yellow 2003 theme kept)
-├── js/lightbox.js      # Dependency-free lightbox (click a photo; Esc/arrows to navigate)
+├── js/lightbox.js      # Dependency-free accessible lightbox with responsive photos
 ├── images/             # Thumbnails (images/N.jpg)
 ├── big/                # Full-size photos (big/N.jpg)
-└── archive/            # 2003 HTML 4.01 site, with tracking disabled
+├── archive/            # 2003 HTML 4.01 site, with tracking disabled
+├── tests/              # Static site audits and lightbox interaction tests
+└── .github/workflows/  # CI running the same checks
 ```
 
 Each destination page shows its photos with their original French captions in a
 masonry gallery; clicking a photo opens it full-size in the lightbox. Sorrente
 has no photos (visited in the evening) and keeps its original text note.
+
+Photo links open the full-size JPEG directly when JavaScript is unavailable.
+With JavaScript, the lightbox provides keyboard navigation, focus management,
+screen-reader announcements, and a choice between the existing thumbnail and
+full-size sources based on the display size.
 
 ## View locally
 
@@ -34,6 +41,22 @@ python -m http.server 8000
 
 Opening `index.html` directly from disk also works (no build step, no
 dependencies).
+
+## Checks
+
+The checks use only Python and Node built-ins; no packages are required:
+
+```bash
+node --check js/lightbox.js
+python3 -m unittest discover -s tests -v
+node --test tests/lightbox.test.js
+```
+
+The Python suite audits local references, image dimensions, navigation
+semantics, responsive sources, and script inclusion. The Node suite executes
+the lightbox against a small DOM fixture to verify mouse and keyboard
+interaction, focus management, announcements, and responsive image updates.
+GitHub Actions runs the same commands for every push and pull request.
 
 ## The 2003 original
 

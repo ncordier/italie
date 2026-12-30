@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Aller au contenu</a>
 <header class="site-header">
 <p class="archive-badge">Site original de 2003, remasterisé — <a href="archive/index.htm">voir la version d'époque</a></p>
 <h1><a href="index.html">Mes premières vacances en Italie</a></h1>
@@ -28,20 +29,20 @@
 <li><a href="pompei.html">Pompéi</a></li>
 <li><a href="capri.html">Capri</a></li>
 <li><a href="sorrente.html">Sorrente</a></li>
-<li><a href="vesuve.html" class="active">Vésuve</a></li>
+<li><a href="vesuve.html" class="active" aria-current="page">Vésuve</a></li>
 <li><a href="assise.html">Assise</a></li>
 <li><a href="venise.html">Venise</a></li>
 <li><a href="verone.html">Vérone</a></li>
 <li><a href="recit.html">Le récit du séjour</a></li>
 </ul>
 </nav>
-<main class="content">
+<main class="content" id="main-content" tabindex="-1">
 <h2>Vésuve</h2>
 <div class="gallery">
 <figure class="gallery-item">
-<button type="button" class="thumb" data-full="big/21.jpg" data-caption="Vue de Naples du plus haut point accessible du Vésuve." aria-label="Agrandir la photo : Vue de Naples du plus haut point accessible du Vésuve.">
+<a class="thumb" href="big/21.jpg" data-lightbox data-srcset="images/21.jpg 600w, big/21.jpg 1536w" data-caption="Vue de Naples du plus haut point accessible du Vésuve." aria-label="Agrandir la photo : Vue de Naples du plus haut point accessible du Vésuve.">
 <img src="images/21.jpg" alt="Vue de Naples du plus haut point accessible du Vésuve." width="600" height="400" loading="lazy" decoding="async">
-</button>
+</a>
 <figcaption>Vue de Naples du plus haut point accessible du Vésuve.</figcaption>
 </figure>
 </div>

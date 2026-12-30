@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<a class="skip-link" href="#main-content">Aller au contenu</a>
 <header class="site-header">
 <p class="archive-badge">Site original de 2003, remasterisé — <a href="archive/index.htm">voir la version d'époque</a></p>
 <h1><a href="index.html">Mes premières vacances en Italie</a></h1>
@@ -21,7 +22,7 @@
 <li><a href="index.html">Accueil</a></li>
 <li><a href="cinque-terre.html">Cinque Terre</a></li>
 <li><a href="florence.html">Florence</a></li>
-<li><a href="pise.html" class="active">Pise</a></li>
+<li><a href="pise.html" class="active" aria-current="page">Pise</a></li>
 <li><a href="lucques.html">Lucques</a></li>
 <li><a href="rome.html">Rome</a></li>
 <li><a href="vatican.html">Vatican</a></li>
@@ -35,19 +36,19 @@
 <li><a href="recit.html">Le récit du séjour</a></li>
 </ul>
 </nav>
-<main class="content">
+<main class="content" id="main-content" tabindex="-1">
 <h2>Pise</h2>
 <div class="gallery">
 <figure class="gallery-item">
-<button type="button" class="thumb" data-full="big/7.jpg" data-caption="J&#x27;ai un petit penchant pour la Tour de Pise." aria-label="Agrandir la photo : J&#x27;ai un petit penchant pour la Tour de Pise.">
+<a class="thumb" href="big/7.jpg" data-lightbox data-srcset="images/7.jpg 400w, big/7.jpg 1024w" data-caption="J&#x27;ai un petit penchant pour la Tour de Pise." aria-label="Agrandir la photo : J&#x27;ai un petit penchant pour la Tour de Pise.">
 <img src="images/7.jpg" alt="J&#x27;ai un petit penchant pour la Tour de Pise." width="400" height="600" loading="lazy" decoding="async">
-</button>
+</a>
 <figcaption>J&#x27;ai un petit penchant pour la Tour de Pise.</figcaption>
 </figure>
 <figure class="gallery-item">
-<button type="button" class="thumb" data-full="big/8.jpg" data-caption="L&#x27;équivalent de Normale Supérieure pour les Italiens." aria-label="Agrandir la photo : L&#x27;équivalent de Normale Supérieure pour les Italiens.">
+<a class="thumb" href="big/8.jpg" data-lightbox data-srcset="images/8.jpg 600w, big/8.jpg 1536w" data-caption="L&#x27;équivalent de Normale Supérieure pour les Italiens." aria-label="Agrandir la photo : L&#x27;équivalent de Normale Supérieure pour les Italiens.">
 <img src="images/8.jpg" alt="L&#x27;équivalent de Normale Supérieure pour les Italiens." width="600" height="400" loading="lazy" decoding="async">
-</button>
+</a>
 <figcaption>L&#x27;équivalent de Normale Supérieure pour les Italiens.</figcaption>
 </figure>
 </div>
